@@ -1,0 +1,24 @@
+baseURL = "https://namihay.xyz/"
+languageCode = "zh-CN"
+defaultContentLanguage = "zh-cn"
+title = "namihay 的小站"
+[pagination]
+  pagerSize = 10
+
+[params]
+  description = "记录学习、生活和一些小折腾。"
+  author = "hatu"
+
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 2
+  [[menu.main]]
+    name = "关于"
+    url = "/about/"
+    weight = 3
